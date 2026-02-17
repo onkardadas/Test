@@ -103,7 +103,8 @@ int main()
         cout<<"2-Add Line"<<endl;
         cout<<"3-Add Text"<<endl;
         cout<<"4-List Objects"<<endl;
-        cout<<"5-Exit"<<endl;
+        cout<<"5-Delete Objects"<<endl;
+        cout<<"6-Exit"<<endl;
 
         cout<<"Enter the choice : "<<endl;
         cin>>choice;
@@ -146,7 +147,16 @@ int main()
                 break;
             }
 
-            case 5:
+            case 5 :
+            {
+               int index;
+               cout<<"enter the index to delete : ";
+               cin>>index;
+               delete allobjects[index];
+               allobjects.erase(allobjects.begin()+index);
+            }
+
+            case 6:
             {
                 cout<<"Exit!!!"<<endl;;
                 return 0;
