@@ -154,6 +154,7 @@ int main()
                cin>>index;
                delete allobjects[index];
                allobjects.erase(allobjects.begin()+index);
+               break;
             }
 
             case 6:
